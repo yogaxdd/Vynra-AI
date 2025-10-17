@@ -420,7 +420,7 @@ export default function Home() {
                     }}
                   />
                   <p className="text-white/60 text-xs mt-2">
-                    Nama akan ditampilkan di sapaan. Kosongkan untuk menggunakan "Hai"
+                    Nama akan ditampilkan di sapaan. Kosongkan untuk menggunakan &quot;Hai&quot;
                   </p>
                 </div>
               </div>
